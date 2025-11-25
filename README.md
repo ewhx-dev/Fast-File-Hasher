@@ -18,7 +18,7 @@ A high-performance command-line utility built in **Rust** to quickly calculate t
 
 1.  **Clone the repository:**
     ```bash
-    git clone []
+    git clone [https://github.com/ewhx-dev/Fast-File-Hasher.git]
     cd fast-hasher
     ```
 
