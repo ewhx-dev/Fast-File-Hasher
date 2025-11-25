@@ -1,0 +1,13 @@
+/target/
+
+/target/*.log
+
+.DS_Store
+*.swp
+*~
+.vscode/
+
+*.exe
+*.dll
+*.so
+*.dylib
